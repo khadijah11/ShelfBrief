@@ -1,0 +1,1 @@
+{"query": "Tell me something not present in the documents.", "retrieved_chunk_ids": [], "scores": [], "answer": "I couldn't find enough information in the provided documents to answer this question.", "refused": true, "latency_ms": 0.2009000163525343, "model": "gemini-3.6-flash", "config": {"top_k": 3, "refusal_score_threshold": 0.25}}

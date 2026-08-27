@@ -1,0 +1,38 @@
+# Chunking / ingest (A/B pair)
+langchain-text-splitters
+llama-index
+
+# Embeddings
+sentence-transformers
+
+# Vector store (A/B pair)
+chromadb
+faiss-cpu
+numpy
+
+# Generation client (A/B pair)
+openai
+google-genai
+
+# Eval framework (A/B pair)
+# ragas 0.4.3 imports ChatVertexAI from langchain_community at import time;
+# that module was removed in langchain-community 0.4.2+. Pin 0.3.31 so
+# `import ragas` works. Use the 3.13 venv (not 3.14).
+ragas==0.4.3
+langchain-community==0.3.31
+langchain-google-genai
+deepeval==4.2.0
+
+# Config / structured output (A/B pair)
+pydantic
+instructor
+
+# CLI + utilities
+python-dotenv
+
+# Dev / tests
+pytest
+
+# API layer (frontend <-> existing RAG pipeline)
+fastapi
+uvicorn

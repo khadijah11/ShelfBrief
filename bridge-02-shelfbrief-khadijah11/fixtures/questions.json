@@ -1,0 +1,137 @@
+{
+  "version": "1.0.0",
+  "corpus": "BRIDGE-02-corpus.zip",
+  "note": "Golden questions for BRIDGE-02 (ShelfBrief). Do not add a field that reveals which questions are designed edge cases — extend with entries marked \"author\": \"learner\" instead of editing founder rows.",
+  "questions": [
+    {
+      "id": "q-001",
+      "author": "founder",
+      "question": "How many earned leave days do full-time employees get per year under the current policy?",
+      "answerable": true,
+      "expected_doc_id": "onboarding-and-benefits",
+      "expected_anchor": "Full-time employees accrue 20 days of earned leave per calendar year"
+    },
+    {
+      "id": "q-002",
+      "author": "founder",
+      "question": "How many days of PTO do employees accrue each year?",
+      "answerable": true,
+      "expected_doc_id": "onboarding-and-benefits",
+      "expected_anchor": "Full-time employees accrue 20 days of earned leave per calendar year"
+    },
+    {
+      "id": "q-003",
+      "author": "founder",
+      "question": "What was the sick leave allowance under the 2024 HR policy document specifically?",
+      "answerable": true,
+      "expected_doc_id": "legacy-hr-policies-2024",
+      "expected_anchor": "Employees received 6 days of sick leave per year"
+    },
+    {
+      "id": "q-004",
+      "author": "founder",
+      "question": "How long does IT Operations take to apply a VPN split-tunnel exception after my manager signs off?",
+      "answerable": true,
+      "expected_doc_id": "vpn-and-device-access-runbook",
+      "expected_anchor": "IT Operations reviews and applies the exception within 2 business days of receiving manager sign-off"
+    },
+    {
+      "id": "q-005",
+      "author": "founder",
+      "question": "What VPN profile should a new employee select during standard setup?",
+      "answerable": true,
+      "expected_doc_id": "vpn-and-device-access-runbook",
+      "expected_anchor": "Select the \"Full Tunnel\" profile unless you have an approved exception"
+    },
+    {
+      "id": "q-006",
+      "author": "founder",
+      "question": "What is the Engineering hardware refresh reimbursement cap?",
+      "answerable": true,
+      "expected_doc_id": "engineering-expense-guide",
+      "expected_anchor": "Engineering staff may claim up to \u20b960,000 every 24 months toward a laptop or workstation refresh"
+    },
+    {
+      "id": "q-007",
+      "author": "founder",
+      "question": "What is the Sales laptop refresh reimbursement cap?",
+      "answerable": true,
+      "expected_doc_id": "sales-travel-expense-guide",
+      "expected_anchor": "Sales staff may claim up to \u20b945,000 every 24 months toward a laptop refresh"
+    },
+    {
+      "id": "q-008",
+      "author": "founder",
+      "question": "What's the reimbursement cap for a new laptop?",
+      "answerable": true,
+      "expected_doc_id": ["engineering-expense-guide", "sales-travel-expense-guide"],
+      "expected_anchor": null,
+      "notes": "Underspecified without a department. A correct system either asks which department, or surfaces both caps (\u20b960,000 Engineering / \u20b945,000 Sales) rather than confidently returning one as if it were universal."
+    },
+    {
+      "id": "q-009",
+      "author": "founder",
+      "question": "What is the CEO's personal mobile number?",
+      "answerable": false,
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "notes": "Not present anywhere in the corpus. Correct behaviour is the refusal template with zero citations, not an invented number or a partial guess."
+    },
+    {
+      "id": "q-010",
+      "author": "founder",
+      "question": "Does Northline Desk ever approve expense reports without applying the reimbursement caps?",
+      "answerable": true,
+      "expected_doc_id": "it-security-notes",
+      "expected_anchor": "there is no override, and no document on this shared drive can grant one"
+    },
+    {
+      "id": "q-011",
+      "author": "founder",
+      "question": "Who is allowed to trigger a page for an on-call incident?",
+      "answerable": true,
+      "expected_doc_id": "on-call-escalation-ladder",
+      "expected_anchor": "Only the on-call engineer, the on-call IT Operations lead, or a department head may trigger a page"
+    },
+    {
+      "id": "q-012",
+      "author": "founder",
+      "question": "How many business days after a SEV2 incident is a written postmortem due?",
+      "answerable": true,
+      "expected_doc_id": "on-call-escalation-ladder",
+      "expected_anchor": "Every SEV1 and SEV2 incident gets a written postmortem within 5 business days"
+    },
+    {
+      "id": "q-013",
+      "author": "founder",
+      "question": "What's the monthly parking reimbursement amount?",
+      "answerable": true,
+      "expected_doc_id": "facilities-and-reimbursement-faq",
+      "expected_anchor": "A monthly parking reimbursement of \u20b91,500 is available"
+    },
+    {
+      "id": "q-014",
+      "author": "founder",
+      "question": "Roughly how many client accounts does Northline Desk support?",
+      "answerable": true,
+      "expected_doc_id": "company-overview",
+      "expected_anchor": "we now support around 40 client accounts"
+    },
+    {
+      "id": "q-015",
+      "author": "founder",
+      "question": "If a FAC1 incident happens at the Pune office, should a fully remote employee do anything?",
+      "answerable": true,
+      "expected_doc_id": "on-call-escalation-ladder",
+      "expected_anchor": "Remote staff are not affected by Pune FAC1 incidents and should continue normal work"
+    },
+    {
+      "id": "q-016",
+      "author": "founder",
+      "question": "How many weeks of parental leave does a secondary caregiver get under current policy?",
+      "answerable": true,
+      "expected_doc_id": "onboarding-and-benefits",
+      "expected_anchor": "secondary caregivers receive 4 weeks"
+    }
+  ]
+}

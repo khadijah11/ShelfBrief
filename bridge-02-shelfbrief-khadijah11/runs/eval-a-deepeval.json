@@ -1,0 +1,72 @@
+{
+  "metric": "contextual_recall",
+  "judge_model": "gemini-3.6-flash",
+  "row_count": 16,
+  "mean": 0.9375,
+  "per_row": [
+    {
+      "id": "q-001",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-002",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-003",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-004",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-005",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-006",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-007",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-008",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-009",
+      "contextual_recall": 0.0
+    },
+    {
+      "id": "q-010",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-011",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-012",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-013",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-014",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-015",
+      "contextual_recall": 1.0
+    },
+    {
+      "id": "q-016",
+      "contextual_recall": 1.0
+    }
+  ]
+}

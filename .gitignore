@@ -1,0 +1,20 @@
+﻿# secrets
+.env
+*.pem
+*.key
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# frontend
+node_modules/
+dist/
+
+# os / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+{"query": "What is the CEO's secret home address?", "retrieved_chunk_ids": ["company-overview.md#0"], "scores": [0.1], "answer": "I couldn't find enough information in the provided documents to answer this question.", "refused": true, "latency_ms": 0.05390000296756625, "model": "gemini-3.6-flash", "config": {"top_k": 3, "refusal_score_threshold": 0.25}}

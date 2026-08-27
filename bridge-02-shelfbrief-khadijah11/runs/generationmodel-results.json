@@ -1,0 +1,312 @@
+[
+  {
+    "timestamp": "2026-08-24T23:40:08.210083",
+    "query": "Who is allowed to trigger a page for an on-call incident?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "on-call-escalation-ladder.md#0",
+        "similarity_score": 0.4727538824081421
+      },
+      {
+        "chunk_id": "on-call-escalation-ladder.md#2",
+        "similarity_score": 0.4553113579750061
+      },
+      {
+        "chunk_id": "on-call-escalation-ladder.md#1",
+        "similarity_score": 0.387371301651001
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Only the on-call engineer, the on-call IT Operations lead, or a department head is allowed to trigger a page [chunk_id: on-call-escalation-ladder.md#0].",
+      "refused": false,
+      "citations": [
+        "on-call-escalation-ladder.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "openrouter/free",
+      "answer": "Only the on\u2011call engineer, the on\u2011call IT Operations lead, or a department head may trigger a page. [chunk_id: on-call-escalation-ladder.md#0]",
+      "refused": false,
+      "citations": [
+        "on-call-escalation-ladder.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-24T23:41:50.353899",
+    "query": "What VPN profile should a new employee select during standard setup?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "vpn-and-device-access-runbook.md#0",
+        "similarity_score": 0.443742573261261
+      },
+      {
+        "chunk_id": "vpn-and-device-access-runbook.md#1",
+        "similarity_score": 0.35286569595336914
+      },
+      {
+        "chunk_id": "vpn-and-device-access-runbook.md#2",
+        "similarity_score": 0.30615347623825073
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "A new employee should select the \"Full Tunnel\" profile during standard setup, unless they have an approved exception [chunk_id: vpn-and-device-access-runbook.md#0].",
+      "refused": false,
+      "citations": [
+        "vpn-and-device-access-runbook.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "openrouter/free",
+      "answer": "A new employee should select the **\"Full Tunnel\"** profile during standard VPN setup, unless they have an approved split\u2011tunnel exception.  \n\n[chunk_id: vpn-and-device-access-runbook.md#0]",
+      "refused": false,
+      "citations": [
+        "vpn-and-device-access-runbook.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-24T23:47:18.517727",
+    "query": "Roughly how many client accounts does Northline Desk support?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "company-overview.md#0",
+        "similarity_score": 0.5436668694019318
+      },
+      {
+        "chunk_id": "vpn-and-device-access-runbook.md#1",
+        "similarity_score": 0.41679346561431885
+      },
+      {
+        "chunk_id": "vpn-and-device-access-runbook.md#0",
+        "similarity_score": 0.4152255654335022
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Northline Desk supports around 40 client accounts [chunk_id: company-overview.md#0].",
+      "refused": false,
+      "citations": [
+        "company-overview.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "openrouter/free",
+      "answer": "Based on the provided context, Northline Desk supports around 40 client accounts.\n\n[chunk_id: company-overview.md#0]",
+      "refused": false,
+      "citations": [
+        "company-overview.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-24T23:51:33.837295",
+    "query": "How many weeks of parental leave does a secondary caregiver get under current policy?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "legacy-hr-policies-2024.md#0",
+        "similarity_score": 0.3578834533691406
+      },
+      {
+        "chunk_id": "onboarding-and-benefits.md#0",
+        "similarity_score": 0.35428184270858765
+      },
+      {
+        "chunk_id": "employee-handbook-index.md#0",
+        "similarity_score": 0.14716118574142456
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Under current policy, secondary caregivers receive 4 weeks of paid parental leave [chunk_id: onboarding-and-benefits.md#0].",
+      "refused": false,
+      "citations": [
+        "onboarding-and-benefits.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "openrouter/free",
+      "answer": "Secondary caregivers receive 4 weeks of parental leave. [chunk_id: onboarding-and-benefits.md#0]",
+      "refused": false,
+      "citations": [
+        "onboarding-and-benefits.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-24T23:56:24.110673",
+    "query": "How many weeks of parental leave does a How many earned leave days do full-time employees get per year under the current policy?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "onboarding-and-benefits.md#0",
+        "similarity_score": 0.5605829656124115
+      },
+      {
+        "chunk_id": "legacy-hr-policies-2024.md#0",
+        "similarity_score": 0.48192042112350464
+      },
+      {
+        "chunk_id": "employee-handbook-index.md#0",
+        "similarity_score": 0.25567543506622314
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Under the current policy, full-time employees receive **20 days of earned leave per calendar year** [chunk_id: onboarding-and-benefits.md#0]. \n\nRegarding parental leave, primary caregivers receive **16 weeks** of paid parental leave, and secondary caregivers receive **4 weeks** [chunk_id: onboarding-and-benefits.md#0].",
+      "refused": false,
+      "citations": [
+        "onboarding-and-benefits.md#0",
+        "onboarding-and-benefits.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "answer": "The current Employee Onboarding & Benefits Guide states that primary caregivers receive **16 weeks** of paid parental leave, while secondary caregivers receive **4 weeks** [chunk_id: onboarding-and-benefits.md#0].  \n\nFull-time employees accrue **20 days of earned leave per calendar year** under the current policy [chunk_id: onboarding-and-benefits.md#0].",
+      "refused": false,
+      "citations": [
+        "onboarding-and-benefits.md#0",
+        "onboarding-and-benefits.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-25T00:02:41.748778",
+    "query": "How many earned leave days do full-time employees get per year under the current policy?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "onboarding-and-benefits.md#0",
+        "similarity_score": 0.5862080454826355
+      },
+      {
+        "chunk_id": "legacy-hr-policies-2024.md#0",
+        "similarity_score": 0.5645917356014252
+      },
+      {
+        "chunk_id": "employee-handbook-index.md#0",
+        "similarity_score": 0.31509846448898315
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Under the current policy, full-time employees accrue 20 days of earned leave per calendar year [chunk_id: onboarding-and-benefits.md#0].",
+      "refused": false,
+      "citations": [
+        "onboarding-and-benefits.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "answer": "Full-time employees accrue 20 days of earned leave per calendar year.[chunk_id: onboarding-and-benefits.md#0]",
+      "refused": false,
+      "citations": [
+        "onboarding-and-benefits.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-25T00:05:54.948999",
+    "query": "What was the sick leave allowance under the 2024 HR policy document specifically?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "legacy-hr-policies-2024.md#0",
+        "similarity_score": 0.669611245393753
+      },
+      {
+        "chunk_id": "onboarding-and-benefits.md#0",
+        "similarity_score": 0.42232632637023926
+      },
+      {
+        "chunk_id": "employee-handbook-index.md#0",
+        "similarity_score": 0.2825852036476135
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Under the 2024 HR policy document, employees received 6 days of sick leave per year [chunk_id: legacy-hr-policies-2024.md#0].",
+      "refused": false,
+      "citations": [
+        "legacy-hr-policies-2024.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "answer": "Under the 2024 HR policy, employees received **6 days of sick leave per year**, requiring a manager's written approval for absences longer than 2 days.[chunk_id: legacy-hr-policies-2024.md#0]",
+      "refused": false,
+      "citations": [
+        "legacy-hr-policies-2024.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-25T00:07:05.067132",
+    "query": "What is the Engineering hardware refresh reimbursement cap?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "engineering-expense-guide.md#0",
+        "similarity_score": 0.6395609974861145
+      },
+      {
+        "chunk_id": "sales-travel-expense-guide.md#0",
+        "similarity_score": 0.5489077270030975
+      },
+      {
+        "chunk_id": "facilities-and-reimbursement-faq.md#0",
+        "similarity_score": 0.33690059185028076
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "Engineering staff may claim up to \u20b960,000 every 24 months toward a hardware refresh [chunk_id: engineering-expense-guide.md#0].",
+      "refused": false,
+      "citations": [
+        "engineering-expense-guide.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "answer": "The Engineering hardware refresh reimbursement cap is **\u20b960,000 every 24 months**. [chunk_id: engineering-expense-guide.md#0]",
+      "refused": false,
+      "citations": [
+        "engineering-expense-guide.md#0"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-08-25T00:08:17.303588",
+    "query": "What's the reimbursement cap for a new laptop?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "sales-travel-expense-guide.md#0",
+        "similarity_score": 0.48204749822616577
+      },
+      {
+        "chunk_id": "engineering-expense-guide.md#0",
+        "similarity_score": 0.4533778429031372
+      },
+      {
+        "chunk_id": "facilities-and-reimbursement-faq.md#0",
+        "similarity_score": 0.26887816190719604
+      }
+    ],
+    "gemini": {
+      "model": "gemini-3.6-flash",
+      "answer": "The reimbursement cap for a laptop depends on the department:\n\n* **Sales staff:** Up to \u20b945,000 every 24 months [chunk_id: sales-travel-expense-guide.md#0].\n* **Engineering staff:** Up to \u20b960,000 every 24 months for a laptop or workstation refresh [chunk_id: engineering-expense-guide.md#0].",
+      "refused": false,
+      "citations": [
+        "sales-travel-expense-guide.md#0",
+        "engineering-expense-guide.md#0"
+      ]
+    },
+    "openrouter": {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "answer": "The reimbursement cap for a new laptop depends on your department:\n\n- **Sales**: up to **\u20b945,000 every 24 months** toward a laptop refresh [chunk_id: sales-travel-expense-guide.md#0]\n- **Engineering**: up to **\u20b960,000 every 24 months** toward a laptop or workstation refresh [chunk_id: engineering-expense-guide.md#0]",
+      "refused": false,
+      "citations": [
+        "sales-travel-expense-guide.md#0",
+        "engineering-expense-guide.md#0"
+      ]
+    }
+  }
+]
