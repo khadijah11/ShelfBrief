@@ -277,8 +277,8 @@ shelfbrief/
 - [ ] Bottleneck respects golden-recall-first veto
 - [ ] One-component fix; whitelist respected; “what I did NOT touch” named
 - [ ] `final-eval.md` hashes match committed raw outputs
-- [ ] `--estimate` documented; canary + embedding mismatch tests green
-- [ ] You can explain your chunker/loader choice and one real failure from your iteration without notes
+- [x] `--estimate` documented; canary + embedding mismatch tests green
+- [x] You can explain your chunker/loader choice and one real failure from your iteration without notes
 
 ---
 

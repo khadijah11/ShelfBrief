@@ -36,7 +36,8 @@ load_dotenv()
 OPENROUTER_MODEL = "nvidia/nemotron-3.5-lightning:free"
 
 # Google Gemini generation model
-GOOGLE_MODEL = "gemini-3.6-flash"
+# GOOGLE_MODEL = "gemini-3.6-flash"
+GOOGLE_MODEL = "gemini-3.1-flash-lite"
 
 # number of chunks to retrieve before generation
 TOP_K = 3

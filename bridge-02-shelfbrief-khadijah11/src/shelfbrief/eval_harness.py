@@ -446,7 +446,8 @@ def run_ragas_faithfulness(
     # run_ragas_context_recall, see the comments there.
     google_key = os.environ.get("GOOGLE_API_KEY")
     if google_key:
-        judge_model = "gemini-3.6-flash"
+        # judge_model = "gemini-3.6-flash"
+        judge_model = "gemini-3.1-flash-lite"
         client = AsyncOpenAI(
             api_key=google_key,
             base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
@@ -775,9 +776,8 @@ def run_deepeval_faithfulness(
     google_key = os.environ.get("GOOGLE_API_KEY")
 
     if google_key:
-
-        judge_model_name = "gemini-3.6-flash"
-
+        # judge_model_name = "gemini-3.6-flash"
+        judge_model_name = "gemini-3.1-flash-lite"
         judge_model = GeminiModel(
             model=judge_model_name,
             api_key=google_key,
@@ -1085,10 +1085,10 @@ def validate_full_coverage(
 # step 10: main method
 if __name__ == "__main__":
 
-    # parse CLI arguments
+    # 1. parse CLI arguments
     args = parse_args()
 
-    # load all fixture questions
+    # 2. load all fixture questions
     questions = load_questions(
         QUESTIONS_FILE
     )
@@ -1097,7 +1097,7 @@ if __name__ == "__main__":
         f"Loaded {len(questions)} fixture questions"
     )
 
-    # estimate the cost of a full evaluation run
+    # 3. estimate the cost of a full evaluation run
     projected_cost = estimate_cost(
         len(questions)
     )
@@ -1107,7 +1107,7 @@ if __name__ == "__main__":
         f"${projected_cost:.2f}"
     )
 
-    # --estimate should print the estimate and exit
+    # 4. --estimate should print the estimate and exit
     if args.estimate:
 
         print(
@@ -1117,7 +1117,7 @@ if __name__ == "__main__":
 
         sys.exit(0)
 
-    # stop the run if it exceeds the configured cost cap
+    # 5. stop the run if it exceeds the configured cost cap
     if (
         projected_cost > COST_CAP_USD
         and not args.override_cost_cap
@@ -1136,7 +1136,7 @@ if __name__ == "__main__":
 
         sys.exit(1)
 
-    # log the evaluation cost preflight
+    # 6. log the evaluation cost preflight
     log_eval_preflight(
         fixture_count=len(questions),
         projected_cost=projected_cost,
@@ -1144,23 +1144,23 @@ if __name__ == "__main__":
         override_cost_cap=args.override_cost_cap,
     )
 
-    # load the embedding model
+    # 7. load the embedding model
     model = load_embedding_model()
 
     print(
         "Loaded embedding model"
     )
 
-    # load index metadata
+    # 8. load index metadata
     metadata = load_index_metadata()
 
-    # validate that the embedding model matches the index
+    # 9. validate that the embedding model matches the index
     validate_embedding_model(
         model,
         metadata
     )
 
-    # load the Chroma collection
+    # 10. load the Chroma collection
     collection = load_chroma_collection()
 
     print(
@@ -1169,36 +1169,41 @@ if __name__ == "__main__":
     )
 
 
-    # retrieve contexts for every question
+    # 11. retrieve contexts for every question
     eval_rows = build_eval_dataset(
         questions,
         model,
         collection
     )
 
-    # save the raw evaluation dataset
+    # 12. save the raw evaluation dataset
     save_eval_dataset(
         eval_rows
     )
 
+    # # 13. run RAGAS Context Recall
     # print("\nStarting RAGAS Context Recall evaluation...")
 
     # ragas_result = run_ragas_context_recall(
     #      eval_rows
     # )
 
-    # print("\nRAGAS evaluation finished!")
+    # print("\nRAGAS Context Recall evaluation finished!")
 
     # print(ragas_result)
 
-    deepeval_result = run_deepeval_contextual_recall(
-         eval_rows
-    )
+    # # 14. run DeepEval Contextual Recall
+    # print("\nStarting DeepEval Contextual Recall evaluation...")
 
-    print("\nDeepEval evaluation finished!")
+    # deepeval_result = run_deepeval_contextual_recall(
+    #      eval_rows
+    # )
 
-    print(deepeval_result)
+    # print("\nDeepEval Contextual Recall evaluation finished!")
 
+    # print(deepeval_result)
+
+    # 15. build the generation eval dataset (Eval Day B)
     print("\nBuilding generation eval dataset (Eval Day B)...")
 
     generation_rows = build_generation_eval_dataset(
@@ -1207,11 +1212,13 @@ if __name__ == "__main__":
         collection,
     )
 
+    # 16. save the generation evaluation dataset
     save_eval_dataset(
         generation_rows,
         output_file="runs/eval-b-dataset.json",
     )
 
+    # 17. run RAGAS Faithfulness
     print("\nStarting RAGAS Faithfulness evaluation...")
 
     ragas_faithfulness_result = run_ragas_faithfulness(
@@ -1222,6 +1229,7 @@ if __name__ == "__main__":
 
     print(ragas_faithfulness_result)
 
+    # 18. run DeepEval Faithfulness
     print("\nStarting DeepEval Faithfulness evaluation...")
 
     deepeval_faithfulness_result = run_deepeval_faithfulness(
